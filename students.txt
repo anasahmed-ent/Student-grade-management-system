@@ -1,0 +1,4 @@
+Undergraduate,Youssef Samir,1002,Mechanical Engineering,55.0;61.0;48.0
+Graduate,Salma Nabil,2002,MBA,67.0;74.0;70.0
+Undergraduate,Mona Adel,1001,Computer Science,72.0;85.0;90.0
+Graduate,Omar Hassan,2001,MSc Data Science,95.0;88.0;91.0
